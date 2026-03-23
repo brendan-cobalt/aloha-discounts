@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__shopify-dev-mcp__learn_shopify_api",
+      "mcp__shopify-dev-mcp__search_docs_chunks",
+      "mcp__shopify-dev-mcp__introspect_graphql_schema",
+      "mcp__shopify-dev-mcp__validate_graphql_codeblocks",
+      "mcp__shopify-dev-mcp__fetch_full_docs",
+      "Bash(grep -oP \"\"hasTag\"\"[^\"\"]*\"\"[^\"\"]*\"\"s*[,}] C:/Users/brstr/.claude/projects/C--Users-brstr-Desktop-checkout-swat-migrations-AlohaCollection-aloha-discounts/5d02b458-9ee1-4846-9adf-78b2ddc8083c/tool-results/mcp-shopify-dev-mcp-fetch_full_docs-1774028916056.txt)"
+    ]
+  }
+}

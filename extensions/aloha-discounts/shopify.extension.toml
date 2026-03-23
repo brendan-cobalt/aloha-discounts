@@ -1,0 +1,29 @@
+api_version = "2026-01"
+
+[[extensions]]
+name = "t:name"
+handle = "aloha-discounts"
+type = "function"
+uid = "e93257c1-1bc6-d9ab-7a6f-780b6a75a02bb351a021"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart-lines-discounts-generate-run"
+
+  [[extensions.targeting]]
+  target = "cart.delivery-options.discounts.generate.run"
+  input_query = "src/cart_delivery_options_discounts_generate_run.graphql"
+  export = "cart-delivery-options-discounts-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"
+
+  # The "$app/config" metafield on the discount is parsed and its top-level keys
+  # injected as GraphQL query variables.  productTagsToCheck and
+  # customerTagsToCheck drive the hasTags() arguments in the input query.
+  [extensions.input.variables]
+  namespace = "$app"
+  key = "config"

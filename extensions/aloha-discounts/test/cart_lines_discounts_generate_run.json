@@ -1,0 +1,159 @@
+{
+  "cart": {
+    "cost": {
+      "subtotalAmount": { "amount": "240.00" }
+    },
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/1",
+        "quantity": 2,
+        "cost": {
+          "amountPerQuantity": { "amount": "80.00" },
+          "compareAtAmountPerQuantity": { "amount": "120.00" }
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "product": {
+            "vendor": "ALOHA Collection",
+            "isGiftCard": false,
+            "productTags": [
+              { "tag": "no-discounts",             "hasTag": false },
+              { "tag": "no-staff-discount",         "hasTag": false },
+              { "tag": "no-partner-discount",       "hasTag": false },
+              { "tag": "no-hoa-discount",           "hasTag": false },
+              { "tag": "promo::lucky11",            "hasTag": false },
+              { "tag": "on-sale",                   "hasTag": false },
+              { "tag": "ns_product_class::Bags",    "hasTag": true  },
+              { "tag": "ns_product_line::Lunch Box","hasTag": false },
+              { "tag": "ns_product_line::Laptop Case","hasTag": false },
+              { "tag": "capsule::hawaiian-airlines","hasTag": false },
+              { "tag": "capsule::alaskan-airlines", "hasTag": false },
+              { "tag": "capsule::horizon-airlines", "hasTag": false },
+              { "tag": "staff-discount-40",         "hasTag": false },
+              { "tag": "staff-discount-50",         "hasTag": false },
+              { "tag": "partner-discount-10",       "hasTag": false },
+              { "tag": "partner-discount-15",       "hasTag": false }
+            ]
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/2",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": { "amount": "80.00" },
+          "compareAtAmountPerQuantity": null
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "product": {
+            "vendor": "ALOHA Collection",
+            "isGiftCard": false,
+            "productTags": [
+              { "tag": "no-discounts",             "hasTag": false },
+              { "tag": "no-staff-discount",         "hasTag": false },
+              { "tag": "no-partner-discount",       "hasTag": false },
+              { "tag": "no-hoa-discount",           "hasTag": false },
+              { "tag": "promo::lucky11",            "hasTag": false },
+              { "tag": "on-sale",                   "hasTag": false },
+              { "tag": "ns_product_class::Bags",    "hasTag": false },
+              { "tag": "ns_product_line::Lunch Box","hasTag": false },
+              { "tag": "ns_product_line::Laptop Case","hasTag": false },
+              { "tag": "capsule::hawaiian-airlines","hasTag": false },
+              { "tag": "capsule::alaskan-airlines", "hasTag": false },
+              { "tag": "capsule::horizon-airlines", "hasTag": false },
+              { "tag": "staff-discount-40",         "hasTag": false },
+              { "tag": "staff-discount-50",         "hasTag": false },
+              { "tag": "partner-discount-10",       "hasTag": false },
+              { "tag": "partner-discount-15",       "hasTag": false }
+            ]
+          }
+        }
+      }
+    ],
+    "buyerIdentity": {
+      "email": "employee@aloha.com",
+      "customer": {
+        "customerTags": [
+          { "tag": "aloha-staff",           "hasTag": true  },
+          { "tag": "aloha-staff-new",       "hasTag": false },
+          { "tag": "staff-free-bags",       "hasTag": true  },
+          { "tag": "hoa-accepted",          "hasTag": false },
+          { "tag": "aloha-partner",         "hasTag": false },
+          { "tag": "hoa-order-count-0",     "hasTag": false },
+          { "tag": "hoa-order-count-1",     "hasTag": false },
+          { "tag": "hoa-order-count-3",     "hasTag": false },
+          { "tag": "one-time-discount-10",  "hasTag": false },
+          { "tag": "one-time-discount-15",  "hasTag": false }
+        ]
+      }
+    }
+  },
+  "discount": {
+    "metafield": {
+      "jsonValue": {
+        "productTagsToCheck": [
+          "no-discounts", "no-staff-discount", "no-partner-discount", "no-hoa-discount",
+          "promo::lucky11", "on-sale",
+          "ns_product_class::Bags", "ns_product_line::Lunch Box", "ns_product_line::Laptop Case",
+          "capsule::hawaiian-airlines", "capsule::alaskan-airlines", "capsule::horizon-airlines",
+          "staff-discount-40", "staff-discount-50", "staff-discount-60",
+          "staff-discount-70", "staff-discount-80", "staff-discount-100",
+          "partner-discount-10", "partner-discount-15", "partner-discount-20",
+          "partner-discount-25", "partner-discount-30"
+        ],
+        "customerTagsToCheck": [
+          "aloha-staff", "aloha-staff-new", "staff-free-bags", "hoa-accepted", "aloha-partner",
+          "hoa-order-count-0",  "hoa-order-count-1",  "hoa-order-count-2",
+          "hoa-order-count-3",  "hoa-order-count-4",  "hoa-order-count-5",
+          "hoa-order-count-6",  "hoa-order-count-7",  "hoa-order-count-8",
+          "hoa-order-count-9",  "hoa-order-count-10", "hoa-order-count-11",
+          "hoa-order-count-12", "hoa-order-count-13", "hoa-order-count-14",
+          "one-time-discount-5",  "one-time-discount-10", "one-time-discount-15",
+          "one-time-discount-20", "one-time-discount-25", "one-time-discount-30",
+          "one-time-discount-35", "one-time-discount-40", "one-time-discount-50",
+          "one-time-discount-60", "one-time-discount-75", "one-time-discount-100"
+        ],
+        "blockTagPrefixes": [
+          "capsule::hawaiian-airlines",
+          "capsule::alaskan-airlines",
+          "capsule::horizon-airlines"
+        ],
+        "staffFreeBagTags": [
+          "ns_product_class::Bags",
+          "ns_product_line::Lunch Box",
+          "ns_product_line::Laptop Case"
+        ],
+        "staffDiscountOverrideTags": [
+          "staff-discount-40", "staff-discount-50", "staff-discount-60",
+          "staff-discount-70", "staff-discount-80", "staff-discount-100"
+        ],
+        "partnerDiscountOverrideTags": [
+          "partner-discount-10", "partner-discount-15", "partner-discount-20",
+          "partner-discount-25", "partner-discount-30"
+        ],
+        "staff": {
+          "discount": 60,
+          "freeBagQty": 2,
+          "newStaffFreeBagQty": 5,
+          "permittedExecutiveEmails": ["lynnabarnard@gmail.com"]
+        },
+        "hoa": {
+          "discount": 40,
+          "orderLimitCount": 10,
+          "orderLimitUnits": 15,
+          "orderLimitAmount": 500
+        },
+        "partners": [
+          { "emailDomain": "hawaiianair.com", "discount": 20, "active": true },
+          { "emailDomain": "alaskaair.com",   "discount": 20, "active": true },
+          { "emailDomain": "horizonair.com",  "discount": 20, "active": true }
+        ],
+        "defaultPartner": {
+          "discount": 30,
+          "active": true
+        }
+      }
+    }
+  }
+}

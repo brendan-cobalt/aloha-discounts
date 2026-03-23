@@ -1,0 +1,55 @@
+# Two variables sourced from the "$app/config" metafield via
+# [extensions.input.variables] in shopify.extension.toml.
+#
+# productTagsToCheck  — union of ALL product tags we need to inspect:
+#                       blocking tags, bag tags, discount-override tags, capsule tags
+# customerTagsToCheck — union of ALL customer tags we need to inspect:
+#                       role tags, hoa-order-count-*, one-time-discount-*
+#
+# Consolidating into ONE hasTags call per object keeps complexity well under 30.
+# Tag classification logic lives in JS via buildTagMap() helper.
+query CartLinesDiscountsGenerateRunInput(
+  $productTagsToCheck: [String!]
+  $customerTagsToCheck: [String!]
+) {
+  cart {
+    cost {
+      subtotalAmount { amount }
+    }
+    lines {
+      id
+      quantity
+      cost {
+        amountPerQuantity { amount }
+        compareAtAmountPerQuantity { amount }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            vendor
+            isGiftCard
+            productTags: hasTags(tags: $productTagsToCheck) {
+              tag
+              hasTag
+            }
+          }
+        }
+      }
+    }
+    buyerIdentity {
+      email
+      customer {
+        customerTags: hasTags(tags: $customerTagsToCheck) {
+          tag
+          hasTag
+        }
+      }
+    }
+  }
+  discount {
+    metafield(namespace: "$app", key: "config") {
+      jsonValue
+    }
+  }
+}
